@@ -1,0 +1,218 @@
+iso3,country,region,income_group,split
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,holdout
+BEN,Benin,Sub-Saharan Africa,Lower middle income,holdout
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,holdout
+BGR,Bulgaria,Europe & Central Asia,High income,holdout
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,holdout
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,holdout
+CUB,Cuba,Latin America & Caribbean,Upper middle income,holdout
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,holdout
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,holdout
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,holdout
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,holdout
+GNQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,holdout
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,holdout
+ISL,Iceland,Europe & Central Asia,High income,holdout
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,holdout
+JPN,Japan,East Asia & Pacific,High income,holdout
+KNA,St. Kitts and Nevis,Latin America & Caribbean,High income,holdout
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,holdout
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,holdout
+LIE,Liechtenstein,Europe & Central Asia,High income,holdout
+LVA,Latvia,Europe & Central Asia,High income,holdout
+MAC,"Macao SAR, China",East Asia & Pacific,High income,holdout
+MDV,Maldives,South Asia,Upper middle income,holdout
+MLI,Mali,Sub-Saharan Africa,Low income,holdout
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,holdout
+MYS,Malaysia,East Asia & Pacific,Upper middle income,holdout
+NAM,Namibia,Sub-Saharan Africa,Lower middle income,holdout
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,holdout
+NPL,Nepal,South Asia,Lower middle income,holdout
+PLW,Palau,East Asia & Pacific,High income,holdout
+PRT,Portugal,Europe & Central Asia,High income,holdout
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,holdout
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,holdout
+SRB,Serbia,Europe & Central Asia,Upper middle income,holdout
+SSD,South Sudan,Sub-Saharan Africa,Low income,holdout
+SWE,Sweden,Europe & Central Asia,High income,holdout
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,High income,holdout
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,holdout
+THA,Thailand,East Asia & Pacific,Upper middle income,holdout
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,holdout
+UGA,Uganda,Sub-Saharan Africa,Low income,holdout
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,holdout
+VEN,"Venezuela, RB",Latin America & Caribbean,Lower middle income,holdout
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,holdout
+ABW,Aruba,Latin America & Caribbean,High income,train
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,train
+AGO,Angola,Sub-Saharan Africa,Lower middle income,train
+ALB,Albania,Europe & Central Asia,Upper middle income,train
+AND,Andorra,Europe & Central Asia,High income,train
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,train
+ARG,Argentina,Latin America & Caribbean,Upper middle income,train
+ARM,Armenia,Europe & Central Asia,Upper middle income,train
+ASM,American Samoa,East Asia & Pacific,High income,train
+AUS,Australia,East Asia & Pacific,High income,train
+AUT,Austria,Europe & Central Asia,High income,train
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,train
+BDI,Burundi,Sub-Saharan Africa,Low income,train
+BEL,Belgium,Europe & Central Asia,High income,train
+BGD,Bangladesh,South Asia,Lower middle income,train
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,train
+BHS,"Bahamas, The",Latin America & Caribbean,High income,train
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,train
+BLR,Belarus,Europe & Central Asia,Upper middle income,train
+BLZ,Belize,Latin America & Caribbean,Upper middle income,train
+BMU,Bermuda,North America,High income,train
+BRA,Brazil,Latin America & Caribbean,Upper middle income,train
+BRB,Barbados,Latin America & Caribbean,High income,train
+BRN,Brunei Darussalam,East Asia & Pacific,High income,train
+BTN,Bhutan,South Asia,Lower middle income,train
+CAF,Central African Republic,Sub-Saharan Africa,Low income,train
+CAN,Canada,North America,High income,train
+CHE,Switzerland,Europe & Central Asia,High income,train
+CHI,Channel Islands,Europe & Central Asia,High income,train
+CHL,Chile,Latin America & Caribbean,High income,train
+CHN,China,East Asia & Pacific,Upper middle income,train
+CIV,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,train
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,train
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,train
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,train
+COL,Colombia,Latin America & Caribbean,Upper middle income,train
+COM,Comoros,Sub-Saharan Africa,Lower middle income,train
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,train
+CRI,Costa Rica,Latin America & Caribbean,High income,train
+CUW,Curacao,Latin America & Caribbean,High income,train
+CYM,Cayman Islands,Latin America & Caribbean,High income,train
+CYP,Cyprus,Europe & Central Asia,High income,train
+CZE,Czechia,Europe & Central Asia,High income,train
+DEU,Germany,Europe & Central Asia,High income,train
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,train
+DMA,Dominica,Latin America & Caribbean,Upper middle income,train
+DNK,Denmark,Europe & Central Asia,High income,train
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,train
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,train
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,train
+ERI,Eritrea,Sub-Saharan Africa,Low income,train
+ESP,Spain,Europe & Central Asia,High income,train
+EST,Estonia,Europe & Central Asia,High income,train
+ETH,Ethiopia,Sub-Saharan Africa,Low income,train
+FIN,Finland,Europe & Central Asia,High income,train
+FJI,Fiji,East Asia & Pacific,Upper middle income,train
+FRA,France,Europe & Central Asia,High income,train
+FRO,Faroe Islands,Europe & Central Asia,High income,train
+GBR,United Kingdom,Europe & Central Asia,High income,train
+GEO,Georgia,Europe & Central Asia,Upper middle income,train
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,train
+GIB,Gibraltar,Europe & Central Asia,High income,train
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,train
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,train
+GRC,Greece,Europe & Central Asia,High income,train
+GRD,Grenada,Latin America & Caribbean,Upper middle income,train
+GRL,Greenland,Europe & Central Asia,High income,train
+GUM,Guam,East Asia & Pacific,High income,train
+GUY,Guyana,Latin America & Caribbean,High income,train
+HKG,"Hong Kong SAR, China",East Asia & Pacific,High income,train
+HND,Honduras,Latin America & Caribbean,Lower middle income,train
+HRV,Croatia,Europe & Central Asia,High income,train
+HTI,Haiti,Latin America & Caribbean,Lower middle income,train
+HUN,Hungary,Europe & Central Asia,High income,train
+IDN,Indonesia,East Asia & Pacific,Upper middle income,train
+IMN,Isle of Man,Europe & Central Asia,High income,train
+IND,India,South Asia,Lower middle income,train
+IRL,Ireland,Europe & Central Asia,High income,train
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,train
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,train
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,train
+ITA,Italy,Europe & Central Asia,High income,train
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,train
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,train
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,train
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,train
+KHM,Cambodia,East Asia & Pacific,Lower middle income,train
+KIR,Kiribati,East Asia & Pacific,Lower middle income,train
+KOR,"Korea, Rep.",East Asia & Pacific,High income,train
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,train
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,train
+LBR,Liberia,Sub-Saharan Africa,Low income,train
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,train
+LKA,Sri Lanka,South Asia,Upper middle income,train
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,train
+LTU,Lithuania,Europe & Central Asia,High income,train
+LUX,Luxembourg,Europe & Central Asia,High income,train
+MAF,St. Martin (French part),Latin America & Caribbean,High income,train
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,train
+MCO,Monaco,Europe & Central Asia,High income,train
+MDA,Moldova,Europe & Central Asia,Upper middle income,train
+MDG,Madagascar,Sub-Saharan Africa,Low income,train
+MEX,Mexico,Latin America & Caribbean,Upper middle income,train
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,train
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,train
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,train
+MMR,Myanmar,East Asia & Pacific,Lower middle income,train
+MNE,Montenegro,Europe & Central Asia,Upper middle income,train
+MNG,Mongolia,East Asia & Pacific,Upper middle income,train
+MNP,Northern Mariana Islands,East Asia & Pacific,High income,train
+MOZ,Mozambique,Sub-Saharan Africa,Low income,train
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,train
+MWI,Malawi,Sub-Saharan Africa,Low income,train
+NCL,New Caledonia,East Asia & Pacific,High income,train
+NER,Niger,Sub-Saharan Africa,Low income,train
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,train
+NLD,Netherlands,Europe & Central Asia,High income,train
+NOR,Norway,Europe & Central Asia,High income,train
+NRU,Naoero,East Asia & Pacific,High income,train
+NZL,New Zealand,East Asia & Pacific,High income,train
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,train
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,train
+PAN,Panama,Latin America & Caribbean,High income,train
+PER,Peru,Latin America & Caribbean,Upper middle income,train
+PHL,Philippines,East Asia & Pacific,Upper middle income,train
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,train
+POL,Poland,Europe & Central Asia,High income,train
+PRI,Puerto Rico (US),Latin America & Caribbean,High income,train
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,train
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,train
+PYF,French Polynesia,East Asia & Pacific,High income,train
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,train
+ROU,Romania,Europe & Central Asia,High income,train
+RUS,Russian Federation,Europe & Central Asia,High income,train
+RWA,Rwanda,Sub-Saharan Africa,Low income,train
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,train
+SDN,Sudan,Sub-Saharan Africa,Low income,train
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,train
+SGP,Singapore,East Asia & Pacific,High income,train
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,train
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,train
+SMR,San Marino,Europe & Central Asia,High income,train
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,train
+STP,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,train
+SUR,Suriname,Latin America & Caribbean,Upper middle income,train
+SVK,Slovak Republic,Europe & Central Asia,High income,train
+SVN,Slovenia,Europe & Central Asia,High income,train
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,train
+SYC,Seychelles,Sub-Saharan Africa,High income,train
+TCA,Turks and Caicos Islands,Latin America & Caribbean,High income,train
+TCD,Chad,Sub-Saharan Africa,Low income,train
+TGO,Togo,Sub-Saharan Africa,Lower middle income,train
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,train
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,train
+TON,Tonga,East Asia & Pacific,Upper middle income,train
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,train
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,train
+TUR,Turkiye,Europe & Central Asia,Upper middle income,train
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,train
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,train
+UKR,Ukraine,Europe & Central Asia,Upper middle income,train
+URY,Uruguay,Latin America & Caribbean,High income,train
+USA,United States,North America,High income,train
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,train
+VGB,British Virgin Islands,Latin America & Caribbean,High income,train
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,High income,train
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,train
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,train
+WSM,Samoa,East Asia & Pacific,Upper middle income,train
+XKX,Kosovo,Europe & Central Asia,Upper middle income,train
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,train
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,train
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,train

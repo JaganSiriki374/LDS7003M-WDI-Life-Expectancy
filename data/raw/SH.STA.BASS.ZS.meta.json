@@ -1,0 +1,7 @@
+{
+  "IndicatorName": "People using at least basic sanitation services (% of population)",
+  "Source": "WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene, World Health Organization (WHO), uri: washdata.org, publisher: WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene (washdata.org), date accessed: 2025-09-30, date published: 2025-08-25;\nUN Children's Fund (UNICEF), uri: washdata.org, note: WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene",
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Limitationsandexceptions": "National, regional and income group estimates are made when data are available for at least 50 percent of the population."
+}

@@ -1,0 +1,7 @@
+{
+  "IndicatorName": "Fertility rate, total (births per woman)",
+  "Source": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT)",
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Limitationsandexceptions": "Annual data series from United Nations Population Division's World Population Prospects are interpolated data from 5-year period data. Therefore they may not reflect real events as much as observed data."
+}

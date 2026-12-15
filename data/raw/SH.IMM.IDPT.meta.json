@@ -1,0 +1,7 @@
+{
+  "IndicatorName": "Immunization, DPT (% of children ages 12-23 months)",
+  "Source": "World Health Organization (WHO), uri: http://www.who.int/immunization/monitoring_surveillance/en/;\nUN Children's Fund (UNICEF)",
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Limitationsandexceptions": "In many developing countries a lack of precise information on the size of the cohort of one-year-old children makes immunization coverage difficult to estimate from program statistics."
+}

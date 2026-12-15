@@ -1,0 +1,7 @@
+{
+  "IndicatorName": "Prevalence of undernourishment (% of population)",
+  "Source": "Food and Agriculture Organization of the United Nations (FAO), uri: http://www.fao.org/faostat/en/#home",
+  "License_Type": "CC BY-4.0",
+  "License_URL": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+  "Limitationsandexceptions": "The prevalence of undernourishment is a model-based estimate, and its reliability depends on the quality of the data used to estimate the model parameters. Measurement errors may affect estimates of dietary energy consumption derived from household surveys and Food Balance Sheets. Because of the probabilistic nature of the estimation and uncertainty associated with the model parameters, the precision of PoU estimates is generally low. National-level PoU point estimates are available only when they exceed 2.5 percent. The indicator cannot identify which individuals in a population are undernourished and, in the absence of representative food-consumption data at the subnational level, can generally be estimated only at the national level."
+}

@@ -1,0 +1,91 @@
+{
+  "chosen_model": "Ridge",
+  "all_tuned": {
+    "Ridge": {
+      "num_features": [
+        "log_gdp_pc",
+        "health_exp_gdp",
+        "log_health_exp_pc",
+        "immun_dpt",
+        "immun_measles",
+        "water_basic",
+        "sanitation_basic",
+        "electricity",
+        "urban_pop",
+        "fertility",
+        "pop_growth",
+        "undernourish",
+        "log1p_hiv_prev",
+        "pm25",
+        "sec_enrol",
+        "year"
+      ],
+      "cat_features": [
+        "region",
+        "income_group"
+      ],
+      "params": {
+        "alpha": 31.622776601683793
+      }
+    },
+    "SVR (RBF)": {
+      "num_features": [
+        "log_gdp_pc",
+        "health_exp_gdp",
+        "log_health_exp_pc",
+        "immun_dpt",
+        "immun_measles",
+        "water_basic",
+        "sanitation_basic",
+        "electricity",
+        "urban_pop",
+        "fertility",
+        "pop_growth",
+        "undernourish",
+        "log1p_hiv_prev",
+        "pm25",
+        "sec_enrol",
+        "year"
+      ],
+      "cat_features": [
+        "region",
+        "income_group"
+      ],
+      "params": {
+        "C": 30,
+        "epsilon": 2.0,
+        "gamma": 0.003
+      }
+    },
+    "Random Forest": {
+      "num_features": [
+        "log_gdp_pc",
+        "health_exp_gdp",
+        "log_health_exp_pc",
+        "immun_dpt",
+        "immun_measles",
+        "water_basic",
+        "sanitation_basic",
+        "electricity",
+        "urban_pop",
+        "fertility",
+        "pop_growth",
+        "undernourish",
+        "log1p_hiv_prev",
+        "pm25",
+        "sec_enrol",
+        "year"
+      ],
+      "cat_features": [
+        "region",
+        "income_group"
+      ],
+      "params": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      }
+    }
+  }
+}

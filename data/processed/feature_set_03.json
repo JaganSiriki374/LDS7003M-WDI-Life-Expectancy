@@ -1,0 +1,24 @@
+{
+  "num_features": [
+    "log_gdp_pc",
+    "health_exp_gdp",
+    "log_health_exp_pc",
+    "immun_dpt",
+    "immun_measles",
+    "water_basic",
+    "sanitation_basic",
+    "electricity",
+    "urban_pop",
+    "fertility",
+    "pop_growth",
+    "undernourish",
+    "log1p_hiv_prev",
+    "pm25",
+    "sec_enrol",
+    "year"
+  ],
+  "cat_features": [
+    "region",
+    "income_group"
+  ]
+}
